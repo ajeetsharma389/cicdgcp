@@ -35,7 +35,7 @@ jobs:
     - name: Build and Push Docker Image
       run: |
         docker build -t us-central1-docker.pkg.dev/iam-registry-lab/my-app-repo/hello-web:v1 .
-        docker push us-central1-docker.pkg.dev/iam-registry-la/my-app-repo/hello-web:v1
+        docker push us-central1-docker.pkg.dev/iam-registry-lab/my-app-repo/hello-web:v1
 
     
         
