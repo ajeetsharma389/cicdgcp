@@ -13,3 +13,9 @@
 # • Cloud Build: Takes your source code, packages it into a container image, and deploys it.
 # • Cloud Run: Runs that container as a serverless web service that scales to zero when idle.
 # • Cloud Logging & Monitoring: Automatically captures standard output (print()), HTTP request logs, latency, and error rates from your running container.
+#
+How They Fit Together
+
+• Cloud Build: Takes your source code, packages it into a container image, and deploys it.
+• Cloud Run: Runs that container as a serverless web service that scales to zero when idle.
+• Cloud Logging & Monitoring: Automatically captures standard output (print()), HTTP request logs, latency, and error rates from your running container.
