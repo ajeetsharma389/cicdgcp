@@ -37,16 +37,16 @@
 ### * ✅ Tier 2 (Application/Web): Private e2-micro VM in your MIG (instance-group-lab-92qw) running nginx on port 80 and connecting privately via psql.
 ### * ⬜ Tier 1 (Public Entry Point): Global Application Load Balancer + Firewall Rule for Load Balancer/Health Checks.
 
-## User’s browser
+> User’s browser
     │ HTTPS
     ▼
-## External Application Load Balancer
+  External Application Load Balancer
     │ HTTP to healthy backends
     ▼
-## Managed Instance Group (web VMs)
+  Managed Instance Group (web VMs)
     │ Private IP connection
     ▼
-## Cloud SQL (private IP, no public IP)
+  Cloud SQL (private IP, no public IP)
 
 
 ### To master Networking, Cloud SQL, and Load Balancers together, you will build a standard 3-tier production architecture:
