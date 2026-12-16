@@ -40,14 +40,18 @@
 ## User’s browser
     │ HTTPS
     ▼
-External Application Load Balancer
+## External Application Load Balancer
     │ HTTP to healthy backends
     ▼
-Managed Instance Group (web VMs)
+## Managed Instance Group (web VMs)
     │ Private IP connection
     ▼
-Cloud SQL (private IP, no public IP)
+## Cloud SQL (private IP, no public IP)
 
-### To master Networking, Cloud SQL, and Load Balancers together, you will build a standard 3-tier production architecture: a public Global Application Load Balancer accepts internet traffic and forwards it to your private Managed Instance Group (MIG), which in turn queries a private Cloud SQL database over Google’s internal network.
+
+### To master Networking, Cloud SQL, and Load Balancers together, you will build a standard 3-tier production architecture:
+a public Global Application Load Balancer accepts internet traffic and forwards it to your private Managed Instance Group (MIG), 
+
+which in turn queries a private Cloud SQL database over Google’s internal network.
 
 
