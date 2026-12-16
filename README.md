@@ -1,6 +1,6 @@
 # cicdgcp
 
-##Task:
+###Task 1:
 
 ###Build and create artifact of an application using docker, GitHub action and GCP artifactory
 
@@ -29,8 +29,9 @@
 ###• Cloud Run: Runs that container as a serverless web service that scales to zero when idle.
 ###• Cloud Logging & Monitoring: Automatically captures standard output (print()), HTTP request logs, latency, and error rates from your running container.
 
+###Task 2:
 
-# Build a small web service behind a load balancer, with its database in Cloud SQL on private networking. So this will cover Cloud Sql, Networking and LoadBalancer
+## Build a small web service behind a load balancer, with its database in Cloud SQL on private networking. So this will cover Cloud Sql, Networking and LoadBalancer
 
 
 User’s browser
